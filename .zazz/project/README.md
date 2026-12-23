@@ -1,0 +1,10 @@
+# Project guide
+
+Contextmap helps a developer or coding agent find the code and written guidance needed for a change. The current tool is a local prototype. The first release covers one Go module and Markdown.
+
+- [Mission](mission.md) defines the user problem and success measures.
+- [Vision](vision.md) explains the language and document roadmap.
+- [Release gates](implementation-plan.md#release-gates) state what still needs proof.
+- [Current architecture](../architecture/README.md) describes the executable and its limits.
+- [Proposals](../proposals/README.md) distinguish decisions from open options.
+- [Research and field notes](../learnings/README.md) keep the evidence behind those choices.

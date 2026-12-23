@@ -1,0 +1,63 @@
+name: CI
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+  push:
+    branches: [main, stage]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GOTOOLCHAIN: local
+      GOPROXY: "off"
+      GOSUMDB: "off"
+      GOWORK: "off"
+      GOTELEMETRY: "off"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Inspect the actual comparison
+        id: select
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: |
+          base="$PUSH_BEFORE"
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
+            base="${GITHUB_SHA}^1"
+          fi
+          go run ./tools/ci "$base" "$GITHUB_SHA" >> "$GITHUB_OUTPUT"
+
+      - name: Check tracked documentation and agent instructions
+        run: bash tools/ci/lint.sh
+
+      - name: Format, vet and build
+        if: steps.select.outputs.docs_only != 'true'
+        run: |
+          files=$(gofmt -l .)
+          if [ -n "$files" ]; then printf '%s\n' "$files"; exit 1; fi
+          go vet ./...
+          go build ./...
+
+      - name: Race tests with the runner's existing tools
+        if: steps.select.outputs.docs_only != 'true'
+        run: |
+          if command -v gopls >/dev/null && [ "$(printf '%s\n' 1.27.3 "$(go env GOVERSION | sed 's/^go//')" | sort -V | head -1)" = 1.27.3 ]; then
+            go build -race -o "$RUNNER_TEMP/contextmap" .
+            CONTEXTMAP_TEST_BIN="$RUNNER_TEMP/contextmap" go test -race -count=1 ./...
+          else
+            echo "::notice::Portable Go fixtures require local gopls and Go 1.27.3. Run the full integration gate before release."
+            go test -race -count=1 -skip '^TestPortableGo$' ./...
+          fi

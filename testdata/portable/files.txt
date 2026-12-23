@@ -1,0 +1,58 @@
+[orchard/go.mod]
+module example.org/orchard
+
+go 1.27.3
+[orchard/core/bins.go]
+package core
+
+func Weigh() int { return 1 }
+[orchard/market.go]
+package orchard
+
+import "example.org/orchard/core"
+
+func Sell() int { return core.Weigh() }
+[orchard/README.md]
+# Orchard
+## Dispatch crates
+Read [fruit weights](notes/farming.md#crate-weights).
+[orchard/notes/farming.md]
+# Field work
+## Crate weights
+Check apple quality before grading fruit.
+## Cold storage
+Inspect the temperature alarm.
+[harbor/go.mod]
+module example.org/harbor
+
+go 1.27.3
+[harbor/pier.go]
+package harbor
+
+func Moor() {}
+func Dock() { Moor() }
+[harbor/crew_test.go]
+package harbor
+
+import "testing"
+
+func TestBerth(t *testing.T) { Moor() }
+[harbor/README.md]
+# Harbor
+## Tide windows
+Use the [landing schedule](times.md#morning-crossings).
+[harbor/times.md]
+## Morning crossings
+Depart at dawn before heavy traffic.
+## Equal signals
+Lights point east.
+## Equal signals
+Lights point west.
+[paper/README.md]
+# Kitchen
+## Supper ideas
+See [soup recipe](menu.md#pumpkin-soup).
+[paper/menu.md]
+## Pumpkin soup
+Prepare roasted squash and toasted seeds.
+[END]

@@ -1,0 +1,11 @@
+/contextmap
+/bin/
+/.zazz/ephemeral/
+.env
+.env.*
+.DS_Store
+*.test
+*.prof
+coverage.out
+go.work
+go.work.sum

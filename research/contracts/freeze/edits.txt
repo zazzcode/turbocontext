@@ -1,0 +1,28 @@
+0 create these files, each with LF after every line
+[go.mod]
+module example.org/parcel
+
+go 1.27.3
+[.zazz/specifications/README.md]
+# Policy
+[Shipping](ship.md)
+[.zazz/specifications/ship.md]
+# Shipping
+## Acceptance
+1. Overnight parcel dispatch requires a delivery receipt. `TestParcel`
+[one/ship_test.go]
+package one
+
+import "testing"
+
+func send() {}
+func TestParcel(t *testing.T) { send() }
+func TestReturn(t *testing.T) { send() }
+[END]
+1 rename one/ship_test.go to one/move_test.go
+2 replace TestParcel with TestReturn in ship.md, preserving size and mtime
+3 add two/other_test.go with the same bytes as one/move_test.go except package two
+4 remove two/other_test.go and replace TestReturn by TestAbsent in ship.md
+5 restore TestReturn in ship.md and rename ship.md to post.md leaving the index unchanged
+6 repair the link to post.md and prepend a blank line to one/move_test.go
+7 replace the call in TestParcel with four spaces followed by two spaces (six spaces total), preserving size and mtime

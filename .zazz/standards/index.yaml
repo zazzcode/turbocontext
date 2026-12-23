@@ -1,0 +1,25 @@
+standards:
+  - file: code-structure.md
+    applies_to:
+      paths: [tools/, research/]
+      activities: [changing Go code, adding an adapter]
+    purpose: Keep product and research boundaries clear.
+  - file: testing.md
+    applies_to:
+      paths: [testdata/, .github/]
+      activities: [verification, benchmarking, release checks]
+    purpose: Select offline checks and evidence requirements.
+  - file: docs-hygiene.md
+    applies_to:
+      paths: [docs/, .zazz/, .agents/]
+      activities: [writing Markdown]
+    purpose: Write scoped, reviewable documentation.
+  - file: agent-skills.md
+    applies_to:
+      paths: [.agents/skills/]
+      activities: [maintaining skills]
+    purpose: Keep workflow instructions portable.
+  - file: pr-process.md
+    applies_to:
+      activities: [preparing or reviewing a pull request]
+    purpose: Preserve human review and evidence.

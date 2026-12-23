@@ -1,0 +1,18 @@
+ok	notes/farming.md:2
+ok	notes/farming.md:2 README.md:3
+ok	README.md:2 3=notes/farming.md#crate-weights
+ok	core/bins.go:3:6
+ok	core/bins.go:3:6 market.go:5:31
+ok	notes/farming.md:2 README.md:3
+ok	core/bins.go:4:6
+error
+ambiguous
+ok	pier.go:3:6
+ok	pier.go:3:6 crew_test.go:5:32 pier.go:4:15
+ok	times.md:1 README.md:3
+ok	pier.go:3:6 crew_test.go:5:32 pier.go:4:15 tug.go:3:14
+ok	pier.go:3:6 crew_test.go:5:32 pier.go:4:15
+ok	menu.md:1 README.md:3
+ok	README.md:2 3=menu.md#pumpkin-soup
+none
+error

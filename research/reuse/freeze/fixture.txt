@@ -1,0 +1,36 @@
+[go.mod]
+module example.org/rail
+
+go 1.27.3
+[.zazz/specifications/README.md]
+# Guide
+[Platform](platform.md)
+[.zazz/specifications/platform.md]
+# Platform
+## Acceptance
+1. Northbound trains accept paper tickets. `TestNorth`
+2. Southbound trains accept mobile tickets. `TestSouth`
+[rail/track_test.go]
+package rail
+
+import "testing"
+
+func TestNorth(t *testing.T) { north() }
+func TestSouth(t *testing.T) { south() }
+[rail/route.go]
+package rail
+
+func north() {}
+func south() {}
+[rail/peer.go]
+package rail
+
+func extra() { north() }
+[END]
+1 peer.go replace north() with south() holding mtime and size
+2 route.go exchange function lines holding mtime and size
+3 peer.go rename to other.go
+4 add rail/new.go identical to initial peer.go but extra becomes spare
+5 remove other.go
+6 switch north and south calls in track_test.go holding mtime and size
+7 prepend blank line to route.go after computing a candidate batch but before publication
