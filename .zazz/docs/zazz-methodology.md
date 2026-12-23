@@ -1,6 +1,6 @@
 # The Zazz Methodology
 
-Contextmap follows Zazz for project decisions, bounded implementation, evidence and human review.
+TurboContext follows Zazz for project decisions, bounded implementation, evidence and human review.
 The [repository instructions](../../AGENTS.md#authorization-and-delivery) govern local authorization
 and the [branch model](../../AGENTS.md#branch-model). Follow the [project guide](../project/README.md)
 for scope and [plan](../project/implementation-plan.md) for release criteria.
@@ -109,13 +109,13 @@ relevant local guide or skill. Do not assume upstream section documents exist in
 ## Section Guide
 
 These are available local routes for the lifecycle stages. Product/architecture documents describe
-Contextmap’s current proposals; workflow skills and standards describe how approved work is handled.
+TurboContext’s current proposals; workflow skills and standards describe how approved work is handled.
 
 | Stage / local reference | Local role |
 | ------- | ------- |
-| [Project Document](../project.md) | Contextmap’s top-level product orientation. |
+| [Project Document](../project.md) | TurboContext’s top-level product orientation. |
 | [Document Storage](../../AGENTS.md#document-model) | Defines where durable docs, active implementation scratch, completed specs, project plans, roadmaps, and milestones live. |
-| [Architecture](../architecture/README.md) | Contextmap’s proposed technical shape. |
+| [Architecture](../architecture/README.md) | TurboContext’s proposed technical shape. |
 | [Proposals](../proposals/README.md) | Current proposal, rationale, research inputs, and open decisions. |
 | [Features and Project Milestones](../project/implementation-plan.md) | Proposed phases/spec slices; milestones and owners remain to be assigned. |
 | [Specifications](../../.agents/skills/spec-builder/SKILL.md) | Defines deliverable specifications as bounded execution contracts. |
@@ -133,11 +133,11 @@ Zazz uses a project-first document model:
 
 - `project.md` explains the product's purpose, users, major capabilities, and durable operating assumptions.
 - `architecture.md` or `architecture/` explains intended technical shape and important system decisions.
-  Contextmap uses `.zazz/architecture/README.md`.
+  TurboContext uses `.zazz/architecture/README.md`.
 - `proposals/` or a declared project-doc location records decisions when the path is uncertain.
-  Contextmap currently keeps its proposals in `.zazz/proposals/` and research notes in `.zazz/learnings/`.
+  TurboContext currently keeps its proposals in `.zazz/proposals/` and research notes in `.zazz/learnings/`.
 - `features/` or a declared project-doc location describes long-lived capabilities and roadmap increments.
-  Contextmap currently keeps capability context and the phase plan in `.zazz/project/`.
+  TurboContext currently keeps capability context and the phase plan in `.zazz/project/`.
 - `specifications/` contains deliverable specifications authored by spec-builder and executed by Contributor Agents inside the worktree. The repo decides whether this directory is tracked, ignored, mirrored, or promoted elsewhere.
 - `ephemeral/` contains active implementation scratch: run logs, QA findings, handoff notes, recovery notes, evidence, and other records that normally stay out of Git. Ephemeral means uncommitted and non-durable, not necessarily memory-only; these files may persist locally until the worktree is removed.
 - `standards/` defines how the software should be built.
@@ -185,7 +185,7 @@ Read the matching [local skill](../../.agents/skills/) on demand.
 | Execution | `spec-driven`, `worktree`, `handoff` |
 | Documentation | `standard-builder`, `doc-check` |
 | Review | `pr-builder`, `pr-review`, `pr-feedback-resolution`, `gh-stack` |
-| Field evidence | `contextmap-improvement-loop` |
+| Field evidence | `turbocontext-improvement-loop` |
 
 Follow the [skill standard](../standards/agent-skills.md) when changing this collection.
 
@@ -218,7 +218,7 @@ When an external document is the source of truth, keep a stable pointer in `AGEN
 
 ## Reference Implementation
 
-Contextmap vendors selected methodology guidance and skills from
+TurboContext vendors selected methodology guidance and skills from
 [zazz-skills](https://github.com/zazzcode/zazz-skills). Local adaptations are recorded here; candidate
 shared-methodology improvements can be proposed upstream separately.
 

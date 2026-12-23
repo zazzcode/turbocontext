@@ -1,3 +1,3 @@
-module github.com/zazzcode/contextmap
+module github.com/zazzcode/turbocontext
 
 go 1.25.0

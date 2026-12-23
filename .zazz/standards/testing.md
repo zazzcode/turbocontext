@@ -6,8 +6,8 @@ From a trusted root with Go 1.27.3, gopls v0.24.0 and cached research dependenci
 
 ```sh
 export GOPROXY=off GOSUMDB=off GOWORK=off GOTOOLCHAIN=local
-go build -race -o bin/contextmap-race .
-CONTEXTMAP_TEST_BIN="$PWD/bin/contextmap-race" go test -race -count=1 ./...
+go build -race -o bin/turbocontext-race .
+TURBOCONTEXT_TEST_BIN="$PWD/bin/turbocontext-race" go test -race -count=1 ./...
 go vet ./...
 (cd research && go test -race ./... && go vet ./...)
 git diff --cached --check

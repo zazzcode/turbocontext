@@ -1,9 +1,9 @@
 ---
-name: contextmap-improvement-loop
-description: "Assess Contextmap on Zazzles or another authorized checkout, compare agent navigation with direct tools, and capture reproducible failures and sanitized feedback. Use for a discovery pilot or a reported stale or incorrect citation."
+name: turbocontext-improvement-loop
+description: "Assess TurboContext on Zazzles or another authorized checkout, compare agent navigation with direct tools, and capture reproducible failures and sanitized feedback. Use for a discovery pilot or a reported stale or incorrect citation."
 ---
 
-# Improve Contextmap from a field task
+# Improve TurboContext from a field task
 
 Read the assigned checkout's instructions and the [pilot protocol](../../../.zazz/learnings/pilots/README.md). Establish the allowed roots, commands, publication boundary and question. Stay within the authorized client and cost limits.
 

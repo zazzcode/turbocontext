@@ -6,6 +6,6 @@ Drafts invite discussion. The project owner records acceptance, deferral or reje
 
 | Proposal | Status |
 |---|---|
-| [001 · Local discovery for Go and Markdown](001-contextmap.md) | Owner-selected scope, prototype imported, release pending |
+| [001 · Local discovery for Go and Markdown](001-turbocontext.md) | Owner-selected scope, prototype imported, release pending |
 | [002 · Coding agent integration](002-agent-integration.md) | CLI trial ready, MCP decision open |
 | [003 · Content map](003-content-map.md) | Exploratory, after MVP |

@@ -1,6 +1,6 @@
 # 001 · Local discovery for Go and Markdown
 
-**Decision owner** — Project maintainer. On 2026-12-23 the owner chose the Contextmap name and first-release scope. Release approval remains open.
+**Decision owner** — Project maintainer. The owner selected TurboContext as the project name and Go and Markdown as the first-release scope. Release approval remains open.
 
 ## Problem
 

@@ -1,6 +1,6 @@
 # Architecture
 
-Contextmap has a local, process-scoped index. One worker serves a fixed root and selection. It can answer document questions with no Go tools on PATH. A Go request lazily starts gopls in that module. No database or network listener is part of the CLI.
+TurboContext has a local, process-scoped index. One worker serves a fixed root and selection. It can answer document questions with no Go tools on PATH. A Go request lazily starts gopls in that module. No database or network listener is part of the CLI.
 
 ```text
 single command or JSON arrays

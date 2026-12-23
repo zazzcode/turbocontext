@@ -1,6 +1,6 @@
-# Contextmap vision
+# TurboContext vision
 
-A developer asks which guidance governs a change, which code implements it and what else uses that code. Contextmap should return a small, inspectable map. Each connection should point to the source that supports it.
+Make finding the right context fast, even as a codebase grows. A developer should be able to ask which guidance governs a change, which code implements it and what else uses that code. TurboContext should return a small, inspectable map. Each connection should point to the source that supports it.
 
 ## What exists
 
@@ -15,7 +15,7 @@ Markdown headings and simple local links form a navigable document index in memo
 
 ## Relationship to Graphify
 
-The overlap is graph exploration across code and writing. Contextmap prioritizes language-specific identity, precise saved-file locations and a small local answer. The earlier trial exercised a Graphify Markdown component only. It did not compare full products. Feature parity, inferred relationships, interactive visualization and a persistent whole-repository graph remain open choices. See the [map proposal](../proposals/003-content-map.md).
+The overlap is graph exploration across code and writing. TurboContext prioritizes language-specific identity, precise saved-file locations and a small local answer. The earlier trial exercised a Graphify Markdown component only. It did not compare full products. Feature parity, inferred relationships, interactive visualization and a persistent whole-repository graph remain open choices. See the [map proposal](../proposals/003-content-map.md).
 
 ## How this vision evolves
 
@@ -23,4 +23,4 @@ The project maintainer revisits this page after each pilot. Record new evidence 
 
 | Date | Direction and open question |
 |---|---|
-| 2026-12-23 | [Start with Go and Markdown](../proposals/001-contextmap.md). Does a bounded map help agents complete real tasks more accurately or with less context? |
+| 2026-12-23 | [Start with Go and Markdown](../proposals/001-turbocontext.md). Does a bounded map help agents complete real tasks more accurately or with less context? |

@@ -1,4 +1,4 @@
-module github.com/zazzcode/contextmap/research
+module github.com/zazzcode/turbocontext/research
 
 go 1.27.3
 

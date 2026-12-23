@@ -1,6 +1,6 @@
 # Historical research sources
 
-These files preserve the local experiments that preceded Contextmap. The root command is the portable prototype's successor. It builds independently of this nested module.
+These files preserve the local experiments that preceded TurboContext. The root command is the portable prototype's successor. It builds independently of this nested module.
 
 | Directory | Purpose |
 |---|---|

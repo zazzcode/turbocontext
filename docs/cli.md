@@ -1,6 +1,6 @@
 # CLI contract
 
-Run `contextmap [-scope PATHS] OP ...` from the physical root of a trusted checkout. Paths are comma-separated, clean, local and relative to that root. Use `.` for the root files, `.,internal,cmd` for two more trees or a list of specific files. Avoid spaces around commas. The scanner skips common generated or hidden directories, including `vendor`, `node_modules`, `testdata` and `ephemeral`. It permits `.zazz`. Recursive walks skip descendant Go module roots. Use a separate invocation per module. Symlink selections, oversized files (over 4 MiB) and scopes over 128 MiB fail. Scope controls the snapshot and returned locations. Go tooling can read the wider workspace and dependencies.
+Run `turbocontext [-scope PATHS] OP ...` from the physical root of a trusted checkout. Paths are comma-separated, clean, local and relative to that root. Use `.` for the root files, `.,internal,cmd` for two more trees or a list of specific files. Avoid spaces around commas. The scanner skips common generated or hidden directories, including `vendor`, `node_modules`, `testdata` and `ephemeral`. It permits `.zazz`. Recursive walks skip descendant Go module roots. Use a separate invocation per module. Symlink selections, oversized files (over 4 MiB) and scopes over 128 MiB fail. Scope controls the snapshot and returned locations. Go tooling can read the wider workspace and dependencies.
 
 ## Queries
 

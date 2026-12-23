@@ -1,11 +1,11 @@
 ---
 name: gh-stack
-description: "Plan, implement, verify, or maintain dependent pull requests in one Contextmap worktree when a specification explicitly calls for a stack or multiple PRs per slice."
+description: "Plan, implement, verify, or maintain dependent pull requests in one TurboContext worktree when a specification explicitly calls for a stack or multiple PRs per slice."
 ---
 
 # GitHub stacked pull requests
 
-Read the [Contextmap gh-stack guide](../../../.zazz/docs/using-gh-stack.md) for setup,
+Read the [TurboContext gh-stack guide](../../../.zazz/docs/using-gh-stack.md) for setup,
 command details, and recovery examples. Follow the single branch and draft PR
 workflow when the assignment specifies a single review unit.
 

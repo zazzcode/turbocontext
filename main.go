@@ -1,4 +1,4 @@
-// Command contextmap searches Markdown and resolves Go identifiers in saved files.
+// Command turbocontext searches Markdown and resolves Go identifiers in saved files.
 package main
 
 import (
@@ -113,7 +113,7 @@ func (w *worker) batch(qs []Query) ([]Answer, error) {
 func run() error {
 	scope := flag.String("scope", ".", "comma-separated local files or folders. Dot means top-level files only")
 	flag.Usage = func() {
-		fmt.Fprintln(os.Stderr, "Usage: contextmap [-scope .,docs] find|in|follow QUESTION [LABEL] | definition|references FILE:LINE:COLUMN | batch\nBatch reads one JSON array per line. Use a trusted checkout. All paths relative to current root.")
+		fmt.Fprintln(os.Stderr, "Usage: turbocontext [-scope .,docs] find|in|follow QUESTION [LABEL] | definition|references FILE:LINE:COLUMN | batch\nBatch reads one JSON array per line. Use a trusted checkout. All paths relative to current root.")
 		flag.PrintDefaults()
 	}
 	flag.Parse()

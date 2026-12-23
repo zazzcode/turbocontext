@@ -1,6 +1,6 @@
 # Project guide
 
-Contextmap helps a developer or coding agent find the code and written guidance needed for a change. The current tool is a local prototype. The first release covers one Go module and Markdown.
+TurboContext provides fast local context retrieval for coding agents and developers. It finds code and written guidance and returns exact locations for review. The current tool is a local prototype. The first release covers one Go module and Markdown.
 
 - [Mission](mission.md) defines the user problem and success measures.
 - [Vision](vision.md) explains the language and document roadmap.

@@ -84,9 +84,9 @@ func runPortable(t *testing.T, projects []string, start, end int) {
 	t.Helper()
 	tmp := t.TempDir()
 	fixture(t, tmp)
-	exe := os.Getenv("CONTEXTMAP_TEST_BIN")
+	exe := os.Getenv("TURBOCONTEXT_TEST_BIN")
 	if exe == "" {
-		exe = filepath.Join(tmp, "contextmap")
+		exe = filepath.Join(tmp, "turbocontext")
 		if out, err := exec.Command("go", "build", "-o", exe, ".").CombinedOutput(); err != nil {
 			t.Fatalf("%s %v", out, err)
 		}

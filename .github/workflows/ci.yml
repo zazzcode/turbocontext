@@ -55,8 +55,8 @@ jobs:
         if: steps.select.outputs.docs_only != 'true'
         run: |
           if command -v gopls >/dev/null && [ "$(printf '%s\n' 1.27.3 "$(go env GOVERSION | sed 's/^go//')" | sort -V | head -1)" = 1.27.3 ]; then
-            go build -race -o "$RUNNER_TEMP/contextmap" .
-            CONTEXTMAP_TEST_BIN="$RUNNER_TEMP/contextmap" go test -race -count=1 ./...
+            go build -race -o "$RUNNER_TEMP/turbocontext" .
+            TURBOCONTEXT_TEST_BIN="$RUNNER_TEMP/turbocontext" go test -race -count=1 ./...
           else
             echo "::notice::Portable Go fixtures require local gopls and Go 1.27.3. Run the full integration gate before release."
             go test -race -count=1 -skip '^TestPortableGo$' ./...
